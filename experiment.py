@@ -227,9 +227,9 @@ Output:
 """
 
 
-GEMINI_MODEL    = "gemini-2.5-flash"
+GEMINI_MODEL    = "gemini-2.5-flash-lite"   # higher free-tier RPD than 'flash' (1000 vs ~250)
 GEMINI_API_KEY  = os.environ.get("GEMINI_API_KEY")
-GEMINI_RPM_GAP  = 4.5   # free tier = 15 RPM, sleep ~4.5s between calls to stay safe
+GEMINI_RPM_GAP  = 4.5   # ~13 RPM; safely under the 15-RPM cap for flash-lite
 
 # Strict response schema -- with this set, Gemini guarantees valid JSON.
 # Without it, the free-tier model occasionally drops commas on long outputs.
@@ -265,12 +265,13 @@ _last_call_t: float = 0.0
 
 
 def _call_llm(prompt: str) -> str:
-    """Call Gemini 2.5 Flash via REST with strict schema-constrained JSON output.
+    """Call Gemini Flash-Lite via REST with strict schema-constrained JSON output.
 
-    Free tier: ~1,500 requests/day, 15 requests/min. The gap below keeps us
-    comfortably under the per-minute cap. Prompts on the free tier may be used
-    for model training; switch to paid tier or another provider if that is a
-    concern.
+    Free tier (as of 2026-05): 15 RPM, ~1000 RPD, 1M TPM for flash-lite.
+    The gap below keeps us under the per-minute cap. We retry once on 429.
+    If you exhaust the daily quota, the only fixes are:
+        (a) wait until midnight Pacific Time for the daily reset, OR
+        (b) switch GEMINI_MODEL to a paid-tier configuration.
     """
     global _last_call_t
     if not GEMINI_API_KEY:
@@ -289,18 +290,28 @@ def _call_llm(prompt: str) -> str:
         "generationConfig": {
             "temperature": 0,
             "responseMimeType": "application/json",
-            "responseSchema": RESPONSE_SCHEMA,    # <-- strict validity guarantee
-            "maxOutputTokens": 8192,              # raised so big repos don't truncate
+            "responseSchema": RESPONSE_SCHEMA,
+            "maxOutputTokens": 8192,
         },
     }
-    r = requests.post(url, json=payload, timeout=120)
-    _last_call_t = time.time()
 
-    if r.status_code == 429:
-        # rate limited: wait a minute and try once more
-        print("  [rate-limited; sleeping 60s]")
-        time.sleep(60)
+    # Try up to 3 times with exponential backoff on 429
+    for attempt in (0, 1, 2):
         r = requests.post(url, json=payload, timeout=120)
+        _last_call_t = time.time()
+        if r.status_code == 429:
+            if attempt == 2:
+                # Surface as an HTTP error so the caller logs it.
+                # NOTE: if this happens on every call, your daily quota is gone.
+                # Wait until midnight Pacific, or upgrade to paid tier.
+                r.raise_for_status()
+            wait = 60 * (2 ** attempt)   # 60s, 120s, 240s
+            print(f"  [429 rate-limited; sleeping {wait}s "
+                  f"(attempt {attempt + 1}/3 — if every call fails, "
+                  f"daily quota may be exhausted)]")
+            time.sleep(wait)
+            continue
+        break
 
     r.raise_for_status()
     body = r.json()
