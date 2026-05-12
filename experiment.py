@@ -231,17 +231,46 @@ GEMINI_MODEL    = "gemini-2.5-flash"
 GEMINI_API_KEY  = os.environ.get("GEMINI_API_KEY")
 GEMINI_RPM_GAP  = 4.5   # free tier = 15 RPM, sleep ~4.5s between calls to stay safe
 
+# Strict response schema -- with this set, Gemini guarantees valid JSON.
+# Without it, the free-tier model occasionally drops commas on long outputs.
+RESPONSE_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "triples": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {
+                    "subject":   {"type": "STRING"},
+                    "predicate": {
+                        "type": "STRING",
+                        "enum": [
+                            "usesLibrary", "dependsOn", "writtenInLanguage",
+                            "implementsTask", "addressesDomain", "appliesMethod",
+                            "usesDataset", "hasIssueAbout",
+                        ],
+                    },
+                    "object":    {"type": "STRING"},
+                    "source":    {"type": "STRING"},
+                },
+                "required": ["subject", "predicate", "object", "source"],
+            },
+        },
+    },
+    "required": ["triples"],
+}
+
 # Module-level state for rate limiting
 _last_call_t: float = 0.0
 
 
 def _call_llm(prompt: str) -> str:
-    """Call Gemini 2.5 Flash via REST. Returns the model's raw text output.
+    """Call Gemini 2.5 Flash via REST with strict schema-constrained JSON output.
 
-    Free tier reminder: ~1,500 requests/day and 15 requests/min; the gap
-    below keeps us comfortably under the per-minute cap. Prompts on the free
-    tier may be used for model training; switch to paid tier or another
-    provider if that is a concern.
+    Free tier: ~1,500 requests/day, 15 requests/min. The gap below keeps us
+    comfortably under the per-minute cap. Prompts on the free tier may be used
+    for model training; switch to paid tier or another provider if that is a
+    concern.
     """
     global _last_call_t
     if not GEMINI_API_KEY:
@@ -260,7 +289,8 @@ def _call_llm(prompt: str) -> str:
         "generationConfig": {
             "temperature": 0,
             "responseMimeType": "application/json",
-            "maxOutputTokens": 4096,
+            "responseSchema": RESPONSE_SCHEMA,    # <-- strict validity guarantee
+            "maxOutputTokens": 8192,              # raised so big repos don't truncate
         },
     }
     r = requests.post(url, json=payload, timeout=120)
@@ -283,8 +313,9 @@ def _call_llm(prompt: str) -> str:
 
 
 def extract_llm() -> None:
-    out_path = DATA_DIR / "llm_triples.jsonl"
-    written = set()
+    out_path   = DATA_DIR / "llm_triples.jsonl"
+    debug_path = DATA_DIR / "failed_llm_responses.log"
+    written: set[str] = set()
     if out_path.exists():
         for line in out_path.open():
             written.add(json.loads(line)["_repo"])
@@ -304,13 +335,19 @@ def extract_llm() -> None:
                 "manifests": {k: v[:1500] for k, v in art["manifests"].items()},
             }, ensure_ascii=False)
 
+            raw: str = ""
             try:
                 raw = _call_llm(user_msg)
-                parsed = json.loads(raw[raw.find("{"): raw.rfind("}") + 1])
+                # With responseSchema, the body is already strict JSON.
+                parsed = json.loads(raw)
                 triples = parsed.get("triples", [])
             except Exception as e:
                 triples = []
-                print(f"[WARN] LLM failure for {full_name}: {e}")
+                # Save the raw response so we can diagnose any remaining failures
+                with debug_path.open("a", encoding="utf-8") as df:
+                    df.write(f"=== {full_name} | error: {e} ===\n{raw}\n\n")
+                print(f"[WARN] LLM failure for {full_name}: {e} "
+                      f"(raw saved to {debug_path.name})")
 
             f.write(json.dumps({"_repo": full_name, "triples": triples}) + "\n")
             f.flush()
