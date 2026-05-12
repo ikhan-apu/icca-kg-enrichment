@@ -1,0 +1,10 @@
+# requirements.txt  --  pip-installable dependencies for the pipeline.
+# Use this if you prefer pip over conda; otherwise use environment.yml.
+#
+# Install:   pip install -r requirements.txt
+
+requests>=2.31           # GitHub + Wikidata + Gemini HTTP calls
+SPARQLWrapper>=2.0       # (optional) direct SPARQL queries
+rapidfuzz>=3.6           # fuzzy string matching for entity linking
+tqdm>=4.66               # progress bars
+python-dotenv>=1.0       # loads .env file (so VS Code / scripts pick up your keys)
