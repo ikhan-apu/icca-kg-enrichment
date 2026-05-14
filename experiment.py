@@ -127,11 +127,22 @@ def sample_repos() -> list[dict[str, Any]]:
 # ---------------------------------------------------------------------------
 # Stage 2: Fetch artifacts (README, issues, manifests)
 # ---------------------------------------------------------------------------
-def _gh_get(url: str, **params) -> Any:
-    headers = {"Authorization": f"token {GITHUB_TOKEN}"} if GITHUB_TOKEN else {}
-    headers["Accept"] = "application/vnd.github+json"
-    r = requests.get(url, headers=headers, params=params, timeout=20)
+def _gh_get(url: str, headers: dict | None = None, **params) -> Any:
+    """GitHub API GET. Accept defaults to JSON; callers can override.
+
+    NOTE: the README endpoint returns base64-encoded content in JSON mode.
+    For raw text, pass headers={"Accept": "application/vnd.github.raw"}.
+    """
+    h = {"Accept": "application/vnd.github+json"}
+    if GITHUB_TOKEN:
+        h["Authorization"] = f"token {GITHUB_TOKEN}"
+    if headers:
+        h.update(headers)
+    r = requests.get(url, headers=h, params=params, timeout=20)
     r.raise_for_status()
+    # If we asked for raw and got back something non-JSON, return as text.
+    if h.get("Accept", "").endswith("raw"):
+        return r.text
     return r.json()
 
 
@@ -142,15 +153,18 @@ def fetch_artifacts(repos: list[dict[str, Any]]) -> None:
         if out_path.exists():
             continue
 
-        # README via the dedicated endpoint (auto-decodes base64)
+        # README via the raw endpoint — returns decoded text directly
         try:
-            readme_resp = _gh_get(
+            readme = _gh_get(
                 f"https://api.github.com/repos/{owner}/{name}/readme",
                 headers={"Accept": "application/vnd.github.raw"},
             )
-            # When Accept=raw, response body is the file content; requests already parsed JSON
-            # so fall back to the encoded path:
-            readme = readme_resp.get("content", "") if isinstance(readme_resp, dict) else readme_resp
+            if not isinstance(readme, str):
+                # Defensive: if the API gave us JSON anyway, decode base64
+                import base64
+                readme = base64.b64decode(readme.get("content", "")).decode(
+                    "utf-8", errors="replace"
+                )
         except Exception:
             readme = ""
 
