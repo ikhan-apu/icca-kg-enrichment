@@ -1,0 +1,1826 @@
+{
+  "python": [
+    "Q28865",
+    1.0
+  ],
+  "dlib": [
+    "Q17052162",
+    1.0
+  ],
+  "facial recognition": [
+    "Q1192553",
+    0.7
+  ],
+  "numpy": [
+    "Q197520",
+    1.0
+  ],
+  "pillow": [
+    "Q37493323",
+    1.0
+  ],
+  "scipy": [
+    "Q197492",
+    1.0
+  ],
+  "android sdk": [
+    "Q29364625",
+    1.0
+  ],
+  "knn example": [
+    null,
+    null
+  ],
+  "unsupported image type": [
+    null,
+    null
+  ],
+  "termux dlib import error": [
+    null,
+    null
+  ],
+  "workflow orchestration": [
+    null,
+    null
+  ],
+  "hatchling": [
+    "Q129270",
+    0.7
+  ],
+  "packaging": [
+    "Q207822",
+    0.7
+  ],
+  "pathspec": [
+    "Q107380507",
+    1.0
+  ],
+  "pluggy": [
+    "Q107380608",
+    1.0
+  ],
+  "tomli": [
+    "Q21493221",
+    0.7
+  ],
+  "trove-classifiers": [
+    null,
+    null
+  ],
+  "airflow dags list-import-errors --local": [
+    null,
+    null
+  ],
+  "data preprocessing": [
+    "Q5227332",
+    0.7
+  ],
+  "linear regression": [
+    "Q10861030",
+    1.0
+  ],
+  "multiple linear regression": [
+    "Q3455877",
+    0.7
+  ],
+  "logistic regression": [
+    "Q1132755",
+    0.7
+  ],
+  "k-nearest neighbors classification": [
+    null,
+    null
+  ],
+  "support vector machines classification": [
+    "Q45357092",
+    0.7
+  ],
+  "naive bayes classification": [
+    "Q33313931",
+    0.7
+  ],
+  "decision trees classification": [
+    null,
+    null
+  ],
+  "scikit-learn": [
+    "Q1026367",
+    1.0
+  ],
+  "beautiful soup": [
+    "Q2893296",
+    1.0
+  ],
+  "datasets": [
+    "Q1172284",
+    0.7
+  ],
+  "machine learning": [
+    "Q2539",
+    1.0
+  ],
+  "gradient descent": [
+    "Q1199743",
+    1.0
+  ],
+  "perception algorithm": [
+    null,
+    null
+  ],
+  "black box machine learning": [
+    null,
+    null
+  ],
+  "kernel trick": [
+    "Q620622",
+    0.7
+  ],
+  "web scraping": [
+    "Q665452",
+    1.0
+  ],
+  "hyperparameter tuning": [
+    "Q48996162",
+    0.7
+  ],
+  "regularization": [
+    "Q2061913",
+    1.0
+  ],
+  "optimization": [
+    "Q141495",
+    0.7
+  ],
+  "statistical learning theory": [
+    "Q7604400",
+    1.0
+  ],
+  "neural network": [
+    "Q192776",
+    0.7
+  ],
+  "tensorflow": [
+    "Q21447895",
+    1.0
+  ],
+  "deep learning": [
+    "Q197536",
+    1.0
+  ],
+  "mnist": [
+    "Q17069496",
+    0.7
+  ],
+  "boston housing": [
+    "Q4947939",
+    0.7
+  ],
+  "bounty platform": [
+    null,
+    null
+  ],
+  "scalability": [
+    "Q727490",
+    1.0
+  ],
+  "reliability": [
+    "Q2689057",
+    0.7
+  ],
+  "performance": [
+    "Q35140",
+    1.0
+  ],
+  "large-scale systems": [
+    "Q96331075",
+    0.7
+  ],
+  "design principles": [
+    "Q105422226",
+    0.7
+  ],
+  "availability": [
+    "Q384871",
+    1.0
+  ],
+  "stability": [
+    "Q23611288",
+    0.7
+  ],
+  "intelligence": [
+    "Q1665657",
+    1.0
+  ],
+  "data": [
+    "Q22983",
+    1.0
+  ],
+  "architecture": [
+    "Q12271",
+    1.0
+  ],
+  "interview": [
+    "Q178651",
+    1.0
+  ],
+  "talks": [
+    "Q622812",
+    0.7
+  ],
+  "books": [
+    "Q37551224",
+    1.0
+  ],
+  "organization": [
+    "Q43229",
+    1.0
+  ],
+  "hiring": [
+    "Q899277",
+    0.7
+  ],
+  "management": [
+    "Q2920921",
+    1.0
+  ],
+  "culture": [
+    "Q11042",
+    1.0
+  ],
+  "communication": [
+    "Q11024",
+    1.0
+  ],
+  "pytorch": [
+    "Q47509047",
+    1.0
+  ],
+  "torch": [
+    "Q47509047",
+    0.7
+  ],
+  "cityscapes": [
+    "Q139865933",
+    1.0
+  ],
+  "mxnet": [
+    "Q22348165",
+    0.7
+  ],
+  "jax": [
+    "Q1111626",
+    1.0
+  ],
+  "paddlepaddle": [
+    "Q116232709",
+    1.0
+  ],
+  "keras": [
+    "Q13094290",
+    1.0
+  ],
+  "opencv": [
+    "Q165277",
+    1.0
+  ],
+  "ffmpeg": [
+    "Q847465",
+    1.0
+  ],
+  "sklearn": [
+    "Q1026367",
+    0.7
+  ],
+  "tqdm": [
+    "Q28975521",
+    1.0
+  ],
+  "h5py": [
+    "Q107380943",
+    1.0
+  ],
+  "numexpr": [
+    "Q107382429",
+    1.0
+  ],
+  "pexpect": [
+    "Q107380687",
+    1.0
+  ],
+  "pynvml": [
+    "Q107382201",
+    1.0
+  ],
+  "tensorboard": [
+    "Q107381457",
+    1.0
+  ],
+  "win32console": [
+    null,
+    null
+  ],
+  "winpty": [
+    null,
+    null
+  ],
+  "fastcluster": [
+    "Q107384668",
+    1.0
+  ],
+  "ffmpy": [
+    "Q107385881",
+    1.0
+  ],
+  "face swapping": [
+    "Q55517471",
+    1.0
+  ],
+  "face recognition": [
+    "Q1192553",
+    0.7
+  ],
+  "face detection": [
+    "Q11681085",
+    1.0
+  ],
+  "gpu detection": [
+    null,
+    null
+  ],
+  "listing computer science courses": [
+    null,
+    null
+  ],
+  "providing video lectures": [
+    null,
+    null
+  ],
+  "computer science education": [
+    "Q15767198",
+    1.0
+  ],
+  "develop, deploy and iterate on production-grade ml applications": [
+    null,
+    null
+  ],
+  "design, develop, deploy and iterate on production-grade ml applications": [
+    null,
+    null
+  ],
+  "hyperopt": [
+    "Q107381656",
+    1.0
+  ],
+  "ipywidgets": [
+    "Q107380851",
+    1.0
+  ],
+  "matplotlib": [
+    "Q2985668",
+    1.0
+  ],
+  "mlflow": [
+    "Q107381745",
+    1.0
+  ],
+  "nltk": [
+    "Q1635410",
+    0.7
+  ],
+  "numpyencoder": [
+    null,
+    null
+  ],
+  "pandas": [
+    "Q15967387",
+    1.0
+  ],
+  "python-dotenv": [
+    "Q107380819",
+    1.0
+  ],
+  "ray": [
+    "Q2133832",
+    1.0
+  ],
+  "snorkel": [
+    "Q196683",
+    0.7
+  ],
+  "sqlalchemy": [
+    "Q1092514",
+    1.0
+  ],
+  "transformers": [
+    "Q1323565",
+    1.0
+  ],
+  "cleanlab": [
+    "Q120634932",
+    1.0
+  ],
+  "jupyterlab": [
+    "Q99439725",
+    1.0
+  ],
+  "lime": [
+    "Q517873",
+    0.7
+  ],
+  "seaborn": [
+    "Q110728733",
+    1.0
+  ],
+  "wordcloud": [
+    "Q107382958",
+    1.0
+  ],
+  "mkdocs": [
+    "Q102565362",
+    1.0
+  ],
+  "mkdocstrings": [
+    "Q107385854",
+    1.0
+  ],
+  "black": [
+    "Q2662465",
+    1.0
+  ],
+  "flake8": [
+    "Q107381364",
+    1.0
+  ],
+  "flake8-pyproject": [
+    "Q120596401",
+    1.0
+  ],
+  "isort": [
+    "Q107380664",
+    1.0
+  ],
+  "pyupgrade": [
+    "Q107385849",
+    1.0
+  ],
+  "great-expectations": [
+    "Q219552",
+    0.7
+  ],
+  "pytest": [
+    "Q28975377",
+    1.0
+  ],
+  "pytest-cov": [
+    "Q107381131",
+    1.0
+  ],
+  "fastapi": [
+    "Q101119404",
+    1.0
+  ],
+  "pre-commit": [
+    "Q107381127",
+    1.0
+  ],
+  "typer": [
+    "Q7860937",
+    0.7
+  ],
+  "anyscale": [
+    "Q116413452",
+    0.7
+  ],
+  "software engineering": [
+    "Q80993",
+    1.0
+  ],
+  "mlops": [
+    "Q60753505",
+    1.0
+  ],
+  "dev to prod": [
+    null,
+    null
+  ],
+  "ci/cd": [
+    "Q138975518",
+    0.7
+  ],
+  "uvicorn": [
+    "Q107382254",
+    1.0
+  ],
+  "pydantic": [
+    "Q107381687",
+    1.0
+  ],
+  "python-multipart": [
+    "Q107382255",
+    1.0
+  ],
+  "pydub": [
+    "Q107382161",
+    1.0
+  ],
+  "pyyaml": [
+    "Q107380446",
+    1.0
+  ],
+  "safehttpx": [
+    null,
+    null
+  ],
+  "semantic-version": [
+    "Q107381767",
+    1.0
+  ],
+  "starlette": [
+    "Q107382286",
+    1.0
+  ],
+  "tomlkit": [
+    "Q107382114",
+    1.0
+  ],
+  "typing-extensions": [
+    "Q107382116",
+    1.0
+  ],
+  "anyio": [
+    "Q107381016",
+    1.0
+  ],
+  "brotli": [
+    "Q135997204",
+    1.0
+  ],
+  "gradio-client": [
+    "Q120733210",
+    0.7
+  ],
+  "hf-gradio": [
+    null,
+    null
+  ],
+  "httpx": [
+    "Q107382076",
+    1.0
+  ],
+  "huggingface-hub": [
+    "Q120549633",
+    0.7
+  ],
+  "jinja2": [
+    "Q4041851",
+    0.7
+  ],
+  "markupsafe": [
+    "Q107370340",
+    1.0
+  ],
+  "orjson": [
+    "Q107382287",
+    1.0
+  ],
+  "pytz": [
+    "Q107380450",
+    1.0
+  ],
+  "audioop-lts": [
+    null,
+    null
+  ],
+  "hatch-requirements-txt": [
+    null,
+    null
+  ],
+  "hatch-fancy-pypi-readme": [
+    null,
+    null
+  ],
+  "react": [
+    "Q19399674",
+    1.0
+  ],
+  "svelte": [
+    "Q16863097",
+    1.0
+  ],
+  "vite": [
+    "Q37257002",
+    1.0
+  ],
+  "prettier": [
+    "Q30147525",
+    1.0
+  ],
+  "eslint": [
+    "Q55452824",
+    1.0
+  ],
+  "vitest": [
+    "Q102083",
+    0.7
+  ],
+  "storybook": [
+    "Q4050213",
+    1.0
+  ],
+  "building machine learning web apps": [
+    null,
+    null
+  ],
+  "sharing machine learning demos": [
+    null,
+    null
+  ],
+  "creating web applications for python functions": [
+    null,
+    null
+  ],
+  "creating user interfaces for machine learning models": [
+    null,
+    null
+  ],
+  "imageeditor brush tool": [
+    null,
+    null
+  ],
+  "textbox preserved_by_key": [
+    null,
+    null
+  ],
+  "text generation": [
+    "Q1513879",
+    0.7
+  ],
+  "computer vision": [
+    "Q844240",
+    1.0
+  ],
+  "audio processing": [
+    "Q2719318",
+    0.7
+  ],
+  "video processing": [
+    "Q3536669",
+    1.0
+  ],
+  "multimodal modeling": [
+    "Q76981232",
+    0.7
+  ],
+  "inference": [
+    "Q408386",
+    1.0
+  ],
+  "training": [
+    "Q216033",
+    0.7
+  ],
+  "axolotl": [
+    "Q22718",
+    1.0
+  ],
+  "unsloth": [
+    null,
+    null
+  ],
+  "deepspeed": [
+    "Q97354185",
+    1.0
+  ],
+  "fsdp": [
+    "Q21086946",
+    0.7
+  ],
+  "pytorch-lightning": [
+    "Q85847011",
+    0.7
+  ],
+  "vllm": [
+    "Q137793309",
+    1.0
+  ],
+  "sglang": [
+    "Q139761223",
+    1.0
+  ],
+  "tgi": [
+    "Q1052281",
+    0.7
+  ],
+  "llama.cpp": [
+    "Q125998452",
+    1.0
+  ],
+  "mlx": [
+    "Q18039976",
+    0.7
+  ],
+  "models": [
+    "Q4299308",
+    0.7
+  ],
+  "insecure deserialization": [
+    null,
+    null
+  ],
+  "tf32 behavior": [
+    null,
+    null
+  ],
+  "julia": [
+    "Q2737173",
+    1.0
+  ],
+  "git": [
+    "Q186055",
+    1.0
+  ],
+  "make": [
+    "Q33401127",
+    1.0
+  ],
+  "openvino": [
+    "Q85790839",
+    1.0
+  ],
+  "tensorflow-cpu": [
+    "Q107382190",
+    1.0
+  ],
+  "torch-xla": [
+    null,
+    null
+  ],
+  "litert-torch": [
+    null,
+    null
+  ],
+  "optree": [
+    "Q127163169",
+    1.0
+  ],
+  "ml-dtypes": [
+    "Q127163171",
+    1.0
+  ],
+  "natural language processing": [
+    "Q30642",
+    1.0
+  ],
+  "time series forecasting": [
+    "Q40314022",
+    0.7
+  ],
+  "recommender systems": [
+    "Q139867250",
+    1.0
+  ],
+  "textvectorization support for grain datasets": [
+    null,
+    null
+  ],
+  "deep learning paper implementations": [
+    null,
+    null
+  ],
+  "optimizers": [
+    "Q129524975",
+    0.7
+  ],
+  "gans": [
+    "Q16870104",
+    1.0
+  ],
+  "reinforcement learning": [
+    "Q830687",
+    1.0
+  ],
+  "capsnet": [
+    "Q55080127",
+    0.7
+  ],
+  "distillation": [
+    "Q74253442",
+    0.7
+  ],
+  "torchvision": [
+    "Q107381670",
+    1.0
+  ],
+  "torchtext": [
+    "Q107381760",
+    1.0
+  ],
+  "labml": [
+    null,
+    null
+  ],
+  "labml-helpers": [
+    null,
+    null
+  ],
+  "einops": [
+    "Q120549803",
+    1.0
+  ],
+  "gym": [
+    "Q43450",
+    0.7
+  ],
+  "opencv-python": [
+    "Q107382097",
+    1.0
+  ],
+  "faiss": [
+    "Q113481551",
+    1.0
+  ],
+  "labml_helpers": [
+    null,
+    null
+  ],
+  "ai/ml development": [
+    "Q132168422",
+    0.7
+  ],
+  "decentralized bounty platform": [
+    null,
+    null
+  ],
+  "gensim": [
+    "Q5533567",
+    1.0
+  ],
+  "huggingface": [
+    "Q107382298",
+    0.7
+  ],
+  "imageio": [
+    "Q92439090",
+    1.0
+  ],
+  "pygame": [
+    "Q1140252",
+    1.0
+  ],
+  "scikit-image": [
+    "Q22442795",
+    1.0
+  ],
+  "smart-open": [
+    "Q107381541",
+    1.0
+  ],
+  "tensorboard-data-server": [
+    "Q107381455",
+    1.0
+  ],
+  "tensorflow-datasets": [
+    "Q107382184",
+    1.0
+  ],
+  "tensorflow-hub": [
+    "Q107386350",
+    0.7
+  ],
+  "tokenizers": [
+    "Q107382144",
+    1.0
+  ],
+  "torchinfo": [
+    null,
+    null
+  ],
+  "artificial intelligence": [
+    "Q11660",
+    1.0
+  ],
+  "student certificates": [
+    null,
+    null
+  ],
+  "tracking completed learning modules": [
+    null,
+    null
+  ],
+  "badges": [
+    "Q2988681",
+    0.7
+  ],
+  "achievements": [
+    "Q2988681",
+    0.7
+  ],
+  "educational usage": [
+    null,
+    null
+  ],
+  "classification": [
+    "Q5962346",
+    0.7
+  ],
+  "regression": [
+    "Q208042",
+    0.7
+  ],
+  "docsify-to-pdf": [
+    null,
+    null
+  ],
+  "polynomial regression plot renders as zigzagged line": [
+    null,
+    null
+  ],
+  "quant investment": [
+    null,
+    null
+  ],
+  "ai-oriented quantitative research": [
+    null,
+    null
+  ],
+  "lgbmodel": [
+    null,
+    null
+  ],
+  "gbdt": [
+    "Q125565197",
+    1.0
+  ],
+  "custom data": [
+    "Q30285871",
+    0.7
+  ],
+  "benchmark sh000300 does not exist": [
+    null,
+    null
+  ],
+  "large language models": [
+    "Q133280509",
+    1.0
+  ],
+  "neural networks": [
+    "Q15708873",
+    1.0
+  ],
+  "lazymargekit": [
+    null,
+    null
+  ],
+  "autoqant": [
+    null,
+    null
+  ],
+  "model family tree": [
+    null,
+    null
+  ],
+  "zerogpu": [
+    null,
+    null
+  ],
+  "autoblitertion": [
+    null,
+    null
+  ],
+  "autodedup": [
+    null,
+    null
+  ],
+  "unslo": [
+    "Q11252293",
+    0.7
+  ],
+  "orpo": [
+    "Q160552",
+    0.7
+  ],
+  "dp": [
+    "Q19652",
+    0.7
+  ],
+  "trl": [
+    "Q172872",
+    0.7
+  ],
+  "rensa": [
+    "Q3425573",
+    0.7
+  ],
+  "agentgraph": [
+    "Q127761199",
+    0.7
+  ],
+  "trust badge": [
+    null,
+    null
+  ],
+  "ap statistics intuition by ms aerin": [
+    null,
+    null
+  ],
+  "go": [
+    "Q41587",
+    0.7
+  ],
+  "observability": [
+    "Q1369844",
+    1.0
+  ],
+  "ai-powered observability": [
+    null,
+    null
+  ],
+  "ssid whitespace handling": [
+    null,
+    null
+  ],
+  "data integration": [
+    "Q386824",
+    1.0
+  ],
+  "data visualization": [
+    "Q6504956",
+    1.0
+  ],
+  "ai agent development": [
+    null,
+    null
+  ],
+  "financial data": [
+    "Q103890060",
+    1.0
+  ],
+  "widget position and size saving": [
+    null,
+    null
+  ],
+  "openai": [
+    "Q21708200",
+    1.0
+  ],
+  "docker": [
+    "Q1537445",
+    0.7
+  ],
+  "rag": [
+    "Q2728155",
+    0.7
+  ],
+  "llm": [
+    "Q115305900",
+    0.7
+  ],
+  "vector search": [
+    "Q106201926",
+    0.7
+  ],
+  "hybrid search": [
+    "Q137734092",
+    0.7
+  ],
+  "full-text search": [
+    "Q83540",
+    1.0
+  ],
+  "langchain": [
+    "Q117340550",
+    1.0
+  ],
+  "llmaindex": [
+    null,
+    null
+  ],
+  "gpt-4": [
+    "Q116709136",
+    1.0
+  ],
+  "mistral": [
+    "Q2981505",
+    1.0
+  ],
+  "ollama": [
+    "Q124636097",
+    1.0
+  ],
+  "streamlit": [
+    "Q107384634",
+    1.0
+  ],
+  "pathway": [
+    "Q4915012",
+    0.7
+  ],
+  "ai pipelines": [
+    null,
+    null
+  ],
+  "enterprise search": [
+    "Q1344700",
+    1.0
+  ],
+  "semantic search": [
+    "Q1891170",
+    1.0
+  ],
+  "question answering": [
+    "Q1074173",
+    1.0
+  ],
+  "document indexing": [
+    "Q1167863",
+    1.0
+  ],
+  "retrieval": [
+    "Q129534751",
+    1.0
+  ],
+  "sharepoint": [
+    "Q18833",
+    0.7
+  ],
+  "google drive": [
+    "Q9340",
+    1.0
+  ],
+  "s3": [
+    "Q7388282",
+    1.0
+  ],
+  "kafka": [
+    "Q16235208",
+    0.7
+  ],
+  "postgresql": [
+    "Q192490",
+    1.0
+  ],
+  "real-time data apis": [
+    null,
+    null
+  ],
+  "pdfs": [
+    "Q54946841",
+    1.0
+  ],
+  "docx": [
+    "Q3033641",
+    0.7
+  ],
+  "indexing error": [
+    null,
+    null
+  ],
+  "chatgpt-like llm": [
+    null,
+    null
+  ],
+  "tiktoken": [
+    "Q120549570",
+    1.0
+  ],
+  "psutil": [
+    "Q107381144",
+    1.0
+  ],
+  "pip": [
+    "Q6541095",
+    1.0
+  ],
+  "build": [
+    "Q41176",
+    0.7
+  ],
+  "twine": [
+    "Q762984",
+    1.0
+  ],
+  "safetensors": [
+    "Q120549813",
+    1.0
+  ],
+  "blobfile": [
+    "Q107383665",
+    1.0
+  ],
+  "chainlit": [
+    "Q137732299",
+    1.0
+  ],
+  "huggingface_hub": [
+    "Q120549633",
+    1.0
+  ],
+  "llms_from_scratch": [
+    null,
+    null
+  ],
+  "requests": [
+    "Q22661317",
+    1.0
+  ],
+  "architecture gallery": [
+    null,
+    null
+  ],
+  "labeled faces in the wild": [
+    "Q110857282",
+    1.0
+  ],
+  "click": [
+    "Q5132414",
+    0.7
+  ],
+  "face_recognition_models": [
+    "Q107386782",
+    0.7
+  ],
+  "task scheduling": [
+    "Q122904011",
+    0.7
+  ],
+  "workflow monitoring": [
+    "Q60025737",
+    0.7
+  ],
+  "k-nearest neighbors": [
+    "Q1071612",
+    0.7
+  ],
+  "support vector machines": [
+    "Q282453",
+    0.7
+  ],
+  "naive bayes": [
+    "Q812530",
+    0.7
+  ],
+  "decision trees": [
+    "Q34786516",
+    0.7
+  ],
+  "word embedding": [
+    "Q18395344",
+    1.0
+  ],
+  "gradient boosted decision trees": [
+    "Q133956909",
+    0.7
+  ],
+  "convolutional neural network": [
+    "Q17084460",
+    1.0
+  ],
+  "recurrent neural network": [
+    "Q1457734",
+    1.0
+  ],
+  "autoencoder": [
+    "Q786435",
+    1.0
+  ],
+  "generative adversarial network": [
+    "Q25104379",
+    1.0
+  ],
+  "cifar-10": [
+    "Q45037095",
+    1.0
+  ],
+  "distributed systems": [
+    "Q3962217",
+    0.7
+  ],
+  "system design": [
+    "Q11307190",
+    0.7
+  ],
+  "deep learning education": [
+    null,
+    null
+  ],
+  "chinese": [
+    "Q7850",
+    1.0
+  ],
+  "face extraction": [
+    null,
+    null
+  ],
+  "model training": [
+    "Q118592699",
+    0.7
+  ],
+  "computer science": [
+    "Q21198",
+    1.0
+  ],
+  "data structures and algorithms": [
+    "Q137842077",
+    1.0
+  ],
+  "systems programming": [
+    "Q1936256",
+    1.0
+  ],
+  "database systems": [
+    "Q1224715",
+    0.7
+  ],
+  "computer networks": [
+    "Q5157456",
+    1.0
+  ],
+  "security": [
+    "Q64706627",
+    1.0
+  ],
+  "quantum computing": [
+    "Q17995793",
+    1.0
+  ],
+  "blockchain development": [
+    "Q137269636",
+    0.7
+  ],
+  "javascript": [
+    "Q2063",
+    0.7
+  ],
+  "typescript": [
+    "Q978185",
+    1.0
+  ],
+  "next": [
+    "Q308993",
+    1.0
+  ],
+  "prisma": [
+    "Q28028073",
+    1.0
+  ],
+  "auth.js": [
+    null,
+    null
+  ],
+  "aws-sdk": [
+    "Q130167569",
+    0.7
+  ],
+  "mdx": [
+    "Q7041828",
+    0.7
+  ],
+  "react-hook-form": [
+    "Q116951295",
+    1.0
+  ],
+  "prompt library": [
+    null,
+    null
+  ],
+  "prompt engineering": [
+    "Q108941486",
+    1.0
+  ],
+  "ai": [
+    "Q11660",
+    0.7
+  ],
+  "first principles": [
+    "Q6130639",
+    0.7
+  ],
+  "software engineering best practices": [
+    null,
+    null
+  ],
+  "machine learning web app builder": [
+    null,
+    null
+  ],
+  "gradio_client": [
+    "Q120733210",
+    1.0
+  ],
+  "imageeditor brush tool default behavior": [
+    null,
+    null
+  ],
+  "textbox preserved_by_key functionality": [
+    null,
+    null
+  ],
+  "multimodal learning": [
+    "Q25052564",
+    1.0
+  ],
+  "hugging face hub": [
+    "Q131939003",
+    1.0
+  ],
+  "pytorch tf32 api deprecation": [
+    null,
+    null
+  ],
+  "flax": [
+    "Q5458244",
+    1.0
+  ],
+  "absl-py": [
+    "Q107381441",
+    1.0
+  ],
+  "timeseries forecasting": [
+    null,
+    null
+  ],
+  "grain": [
+    "Q37308771",
+    1.0
+  ],
+  "grain support for textvectorization": [
+    null,
+    null
+  ],
+  "transformer implementation": [
+    null,
+    null
+  ],
+  "generative adversarial networks": [
+    "Q25104379",
+    0.7
+  ],
+  "graph neural networks": [
+    "Q137359035",
+    0.7
+  ],
+  "diffusion models": [
+    "Q33556960",
+    0.7
+  ],
+  "knowledge representation": [
+    "Q3478658",
+    0.7
+  ],
+  "genetic algorithms": [
+    "Q18614325",
+    1.0
+  ],
+  "multi-agent systems": [
+    "Q529909",
+    0.7
+  ],
+  "education": [
+    "Q8434",
+    1.0
+  ],
+  "polynomial regression": [
+    "Q45343",
+    1.0
+  ],
+  "r": [
+    "Q206904",
+    1.0
+  ],
+  "polynomial regression visualization": [
+    null,
+    null
+  ],
+  "redis": [
+    "Q2136322",
+    1.0
+  ],
+  "dill": [
+    "Q16869566",
+    1.0
+  ],
+  "fire": [
+    "Q2044",
+    0.7
+  ],
+  "filelock": [
+    "Q107380561",
+    1.0
+  ],
+  "ruamel.yaml": [
+    "Q107380984",
+    1.0
+  ],
+  "quantitative investment": [
+    "Q130556786",
+    0.7
+  ],
+  "supervised learning": [
+    "Q334384",
+    1.0
+  ],
+  "market dynamics modeling": [
+    null,
+    null
+  ],
+  "rd-agent": [
+    null,
+    null
+  ],
+  "benchmark configuration": [
+    "Q62112190",
+    0.7
+  ],
+  "large language model training": [
+    null,
+    null
+  ],
+  "fine-tuning": [
+    "Q2828883",
+    1.0
+  ],
+  "quantization": [
+    "Q636027",
+    1.0
+  ],
+  "dpo": [
+    "Q11323689",
+    0.7
+  ],
+  "qlora": [
+    null,
+    null
+  ],
+  "gptq": [
+    "Q117315350",
+    1.0
+  ],
+  "gguf": [
+    "Q127427530",
+    1.0
+  ],
+  "exllama": [
+    null,
+    null
+  ],
+  "mergekit": [
+    null,
+    null
+  ],
+  "infrastructure monitoring": [
+    "Q124443161",
+    0.7
+  ],
+  "anomaly detection": [
+    "Q3560506",
+    1.0
+  ],
+  "ssid parsing with whitespace": [
+    null,
+    null
+  ],
+  "financial data integration": [
+    null,
+    null
+  ],
+  "finance": [
+    "Q43015",
+    1.0
+  ],
+  "retrieval augmented generation": [
+    "Q121362277",
+    0.7
+  ],
+  "usearch": [
+    "Q114841186",
+    1.0
+  ],
+  "tantivy": [
+    "Q110706496",
+    1.0
+  ],
+  "llamaindex": [
+    "Q125446413",
+    1.0
+  ],
+  "gpt-4o": [
+    "Q125919502",
+    1.0
+  ],
+  "indexing error with missing doc column": [
+    null,
+    null
+  ],
+  "cython": [
+    "Q975594",
+    1.0
+  ],
+  "numba": [
+    "Q12500983",
+    1.0
+  ],
+  "intel mkl": [
+    "Q6786762",
+    0.7
+  ],
+  "cudnn": [
+    "Q41557910",
+    0.7
+  ],
+  "nccl": [
+    "Q1189606",
+    0.7
+  ],
+  "setuptools": [
+    "Q10370776",
+    1.0
+  ],
+  "cmake": [
+    "Q1023904",
+    1.0
+  ],
+  "ninja": [
+    "Q50825725",
+    1.0
+  ],
+  "six": [
+    "Q661834",
+    0.7
+  ],
+  "fsspec": [
+    "Q107380988",
+    1.0
+  ],
+  "networkx": [
+    "Q7000696",
+    1.0
+  ],
+  "sympy": [
+    "Q7661910",
+    0.7
+  ],
+  "tensor computation": [
+    "Q59166132",
+    0.7
+  ],
+  "deep neural networks": [
+    "Q139870579",
+    0.7
+  ],
+  "automatic differentiation": [
+    "Q787371",
+    1.0
+  ],
+  "language model pretraining": [
+    null,
+    null
+  ],
+  "language model finetuning": [
+    null,
+    null
+  ],
+  "text classification": [
+    "Q102190569",
+    1.0
+  ],
+  "instruction following": [
+    "Q34207220",
+    0.7
+  ],
+  "joblib": [
+    "Q107381460",
+    1.0
+  ],
+  "narwhals": [
+    "Q130332987",
+    1.0
+  ],
+  "threadpoolctl": [
+    "Q107381461",
+    1.0
+  ],
+  "plotly": [
+    "Q17146476",
+    1.0
+  ],
+  "data mining": [
+    "Q172491",
+    1.0
+  ],
+  "callback support": [
+    null,
+    null
+  ],
+  "data app development": [
+    null,
+    null
+  ],
+  "dashboard creation": [
+    null,
+    null
+  ],
+  "report generation": [
+    "Q7314108",
+    0.7
+  ],
+  "chat app development": [
+    null,
+    null
+  ],
+  "c++": [
+    "Q2407",
+    1.0
+  ],
+  "optical character recognition": [
+    "Q167555",
+    1.0
+  ],
+  "leptonica": [
+    null,
+    null
+  ],
+  "zlib": [
+    "Q207240",
+    1.0
+  ],
+  "libpng": [
+    "Q838041",
+    1.0
+  ],
+  "libtiff": [
+    "Q1017110",
+    1.0
+  ],
+  "lstm neural network": [
+    "Q127765059",
+    0.7
+  ],
+  "document analysis": [
+    "Q30672397",
+    0.7
+  ],
+  "object detection": [
+    "Q3045304",
+    1.0
+  ],
+  "instance segmentation": [
+    "Q54556143",
+    1.0
+  ],
+  "image classification": [
+    "Q98526763",
+    1.0
+  ],
+  "pose estimation": [
+    "Q133567829",
+    1.0
+  ],
+  "tracking": [
+    "Q2143522",
+    0.7
+  ],
+  "coco": [
+    "Q5815826",
+    1.0
+  ],
+  "protobuf symbol collision": [
+    null,
+    null
+  ],
+  "inconsistent detection results": [
+    null,
+    null
+  ],
+  "ultralytics": [
+    "Q133503574",
+    1.0
+  ],
+  "image segmentation": [
+    "Q56933",
+    1.0
+  ],
+  "groovy": [
+    "Q135022003",
+    1.0
+  ],
+  "semantic_version": [
+    "Q107381767",
+    0.7
+  ],
+  "typing_extensions": [
+    "Q107382116",
+    0.7
+  ],
+  "c": [
+    "Q623",
+    0.7
+  ],
+  "expecttest": [
+    "Q120550500",
+    1.0
+  ],
+  "gitpython": [
+    "Q107381008",
+    1.0
+  ]
+}

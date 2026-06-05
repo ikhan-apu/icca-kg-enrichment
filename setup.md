@@ -2,7 +2,7 @@
 
 Follow this once. After it works, the whole pipeline is a few `python ...` commands.
 
-This guide assumes the same environment you used for the ontology-alignment project: Anaconda installed at `D:\ProgramData\anaconda3`, GitHub username `ikhan-apu`, GitHub Desktop and VS Code already installed, PowerShell execution policy already set to `RemoteSigned` (you did this last time).
+This guide assumes the same environment you used for the ontology-alignment project: Anaconda installed at `D:\ProgramData\anaconda3`, GitHub username `(removed for double blind)`, GitHub Desktop and VS Code already installed, PowerShell execution policy already set to `RemoteSigned` (you did this last time).
 
 ---
 
@@ -121,7 +121,7 @@ Open GitHub Desktop. You should see all the scaffolding files listed as changes.
 - Click **Commit to main**
 - Click **Push origin** at the top.
 
-Verify by refreshing `https://github.com/ikhan-apu/icca-kg-enrichment` in your browser. You should see all the files **except** `.env`, `data/`, and `paper/*.pdf` (those are gitignored — that's correct).
+Verify by refreshing the gihub repo in your browser. You should see all the files **except** `.env`, `data/`, and `paper/*.pdf` (those are gitignored — that's correct).
 
 ---
 

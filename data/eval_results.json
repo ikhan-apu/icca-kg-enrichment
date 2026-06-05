@@ -1,0 +1,318 @@
+{
+  "inter_rater": {
+    "kappa": 0.57,
+    "n_pairs": 221,
+    "agreement_rate": 0.842,
+    "per_relation_kappa": {
+      "usesLibrary": [
+        0.724,
+        77
+      ],
+      "dependsOn": [
+        0.0,
+        38
+      ],
+      "writtenInLanguage": [
+        1.0,
+        16
+      ],
+      "implementsTask": [
+        0.833,
+        40
+      ],
+      "appliesMethod": [
+        0.199,
+        25
+      ],
+      "usesDataset": [
+        0.25,
+        12
+      ],
+      "hasIssueAbout": [
+        0.154,
+        11
+      ]
+    }
+  },
+  "gold_standard": {
+    "total_rows": 922,
+    "original_sample": 221,
+    "expansion_sample": 552,
+    "claude_supplement_sample": 149,
+    "agreed": 186,
+    "adjudicated": 35,
+    "user_fallback": 0,
+    "claude_supplement": 149
+  },
+  "extractors": {
+    "llm": {
+      "usesLibrary": {
+        "P": 0.77,
+        "R": 0.75,
+        "F1": 0.76,
+        "TP": 117,
+        "FP": 35,
+        "FN": 39,
+        "total_emitted": 152
+      },
+      "dependsOn": {
+        "P": 0.95,
+        "R": 0.527,
+        "F1": 0.678,
+        "TP": 96,
+        "FP": 5,
+        "FN": 86,
+        "total_emitted": 101
+      },
+      "writtenInLanguage": {
+        "P": 1.0,
+        "R": 0.452,
+        "F1": 0.622,
+        "TP": 14,
+        "FP": 0,
+        "FN": 17,
+        "total_emitted": 14
+      },
+      "implementsTask": {
+        "P": 0.712,
+        "R": 0.495,
+        "F1": 0.584,
+        "TP": 52,
+        "FP": 21,
+        "FN": 53,
+        "total_emitted": 73
+      },
+      "addressesDomain": {
+        "P": 1.0,
+        "R": 0.079,
+        "F1": 0.146,
+        "TP": 3,
+        "FP": 0,
+        "FN": 35,
+        "total_emitted": 3
+      },
+      "appliesMethod": {
+        "P": 0.923,
+        "R": 0.686,
+        "F1": 0.787,
+        "TP": 24,
+        "FP": 2,
+        "FN": 11,
+        "total_emitted": 26
+      },
+      "usesDataset": {
+        "P": 0.562,
+        "R": 0.692,
+        "F1": 0.621,
+        "TP": 9,
+        "FP": 7,
+        "FN": 4,
+        "total_emitted": 16
+      },
+      "hasIssueAbout": {
+        "P": 0.556,
+        "R": 0.577,
+        "F1": 0.566,
+        "TP": 15,
+        "FP": 12,
+        "FN": 11,
+        "total_emitted": 27
+      },
+      "__micro__": {
+        "P": 0.801,
+        "R": 0.563,
+        "F1": 0.661,
+        "TP": 330,
+        "FP": 82,
+        "FN": 256,
+        "total_emitted": 412
+      }
+    },
+    "claude": {
+      "usesLibrary": {
+        "P": 0.904,
+        "R": 0.429,
+        "F1": 0.581,
+        "TP": 66,
+        "FP": 7,
+        "FN": 88,
+        "total_emitted": 73
+      },
+      "dependsOn": {
+        "P": 0.987,
+        "R": 0.831,
+        "F1": 0.902,
+        "TP": 148,
+        "FP": 2,
+        "FN": 30,
+        "total_emitted": 150
+      },
+      "writtenInLanguage": {
+        "P": 1.0,
+        "R": 0.903,
+        "F1": 0.949,
+        "TP": 28,
+        "FP": 0,
+        "FN": 3,
+        "total_emitted": 28
+      },
+      "implementsTask": {
+        "P": 0.848,
+        "R": 0.632,
+        "F1": 0.724,
+        "TP": 67,
+        "FP": 12,
+        "FN": 39,
+        "total_emitted": 79
+      },
+      "addressesDomain": {
+        "P": 0.972,
+        "R": 0.921,
+        "F1": 0.946,
+        "TP": 35,
+        "FP": 1,
+        "FN": 3,
+        "total_emitted": 36
+      },
+      "appliesMethod": {
+        "P": 0.786,
+        "R": 0.314,
+        "F1": 0.449,
+        "TP": 11,
+        "FP": 3,
+        "FN": 24,
+        "total_emitted": 14
+      },
+      "usesDataset": {
+        "P": 1.0,
+        "R": 0.462,
+        "F1": 0.632,
+        "TP": 6,
+        "FP": 0,
+        "FN": 7,
+        "total_emitted": 6
+      },
+      "hasIssueAbout": {
+        "P": 0.923,
+        "R": 0.462,
+        "F1": 0.615,
+        "TP": 12,
+        "FP": 1,
+        "FN": 14,
+        "total_emitted": 13
+      },
+      "__micro__": {
+        "P": 0.935,
+        "R": 0.642,
+        "F1": 0.761,
+        "TP": 373,
+        "FP": 26,
+        "FN": 208,
+        "total_emitted": 399
+      }
+    },
+    "baseline": {
+      "usesLibrary": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 155,
+        "total_emitted": 0
+      },
+      "dependsOn": {
+        "P": 1.0,
+        "R": 0.522,
+        "F1": 0.686,
+        "TP": 93,
+        "FP": 0,
+        "FN": 85,
+        "total_emitted": 93
+      },
+      "writtenInLanguage": {
+        "P": 1.0,
+        "R": 0.581,
+        "F1": 0.735,
+        "TP": 18,
+        "FP": 0,
+        "FN": 13,
+        "total_emitted": 18
+      },
+      "implementsTask": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 106,
+        "total_emitted": 0
+      },
+      "addressesDomain": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 38,
+        "total_emitted": 0
+      },
+      "appliesMethod": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 35,
+        "total_emitted": 0
+      },
+      "usesDataset": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 13,
+        "total_emitted": 0
+      },
+      "hasIssueAbout": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 26,
+        "total_emitted": 0
+      },
+      "__micro__": {
+        "P": 1.0,
+        "R": 0.191,
+        "F1": 0.32,
+        "TP": 111,
+        "FP": 0,
+        "FN": 471,
+        "total_emitted": 111
+      }
+    }
+  },
+  "linking_and_novelty": {
+    "llm": {
+      "n_correct_triples": 330,
+      "n_linked_to_wikidata": 284,
+      "linking_rate": 0.861,
+      "novelty_proxy_rate": 0.139
+    },
+    "claude": {
+      "n_correct_triples": 373,
+      "n_linked_to_wikidata": 340,
+      "linking_rate": 0.912,
+      "novelty_proxy_rate": 0.088
+    },
+    "baseline": {
+      "n_correct_triples": 111,
+      "n_linked_to_wikidata": 106,
+      "linking_rate": 0.955,
+      "novelty_proxy_rate": 0.045
+    }
+  }
+}

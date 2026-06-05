@@ -1,0 +1,14 @@
+Inter-rater Cohen's kappa (post-writtenInLanguage fix)
+============================================================
+Overall kappa: 0.570
+Overlapping triples annotated by both raters: 221
+Raw agreement: 186/221 = 84.2%
+
+Per-relation kappa (where n >= 5):
+  usesLibrary            kappa=0.724  n=77
+  dependsOn              kappa=0.000  n=38
+  writtenInLanguage      kappa=1.000  n=16
+  implementsTask         kappa=0.833  n=40
+  appliesMethod          kappa=0.199  n=25
+  usesDataset            kappa=0.250  n=12
+  hasIssueAbout          kappa=0.154  n=11

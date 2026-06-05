@@ -1,0 +1,366 @@
+{
+  "config": {
+    "seed": 42,
+    "n_per_extractor": 15,
+    "predicate_to_wikidata": {
+      "dependsOn": "P1547",
+      "writtenInLanguage": "P277",
+      "usesLibrary": "P1547",
+      "addressesDomain": "P921",
+      "implementsTask": null,
+      "appliesMethod": null,
+      "usesDataset": null,
+      "hasIssueAbout": null
+    }
+  },
+  "per_triple": [
+    {
+      "extractor": "claude",
+      "subject": "tesseract-ocr/tesseract",
+      "predicate": "usesLibrary",
+      "object": "libpng",
+      "subject_qid": "Q945242",
+      "object_qid": "Q838041",
+      "wd_property": "P1547",
+      "classification": "STATEMENT-NOVEL",
+      "statement_found": false
+    },
+    {
+      "extractor": "claude",
+      "subject": "microsoft/qlib",
+      "predicate": "hasIssueAbout",
+      "object": "benchmark configuration",
+      "subject_qid": null,
+      "object_qid": "Q62112190",
+      "wd_property": null,
+      "classification": "PROPERTY-NOVEL",
+      "statement_found": null
+    },
+    {
+      "extractor": "claude",
+      "subject": "huggingface/transformers",
+      "predicate": "usesDataset",
+      "object": "hugging face hub",
+      "subject_qid": null,
+      "object_qid": "Q131939003",
+      "wd_property": null,
+      "classification": "PROPERTY-NOVEL",
+      "statement_found": null
+    },
+    {
+      "extractor": "claude",
+      "subject": "huggingface/transformers",
+      "predicate": "implementsTask",
+      "object": "text generation",
+      "subject_qid": null,
+      "object_qid": "Q1513879",
+      "wd_property": null,
+      "classification": "PROPERTY-NOVEL",
+      "statement_found": null
+    },
+    {
+      "extractor": "claude",
+      "subject": "ultralytics/yolov5",
+      "predicate": "dependsOn",
+      "object": "pillow",
+      "subject_qid": "Q123203439",
+      "object_qid": "Q37493323",
+      "wd_property": "P1547",
+      "classification": "STATEMENT-NOVEL",
+      "statement_found": false
+    },
+    {
+      "extractor": "claude",
+      "subject": "GokuMohandas/Made-With-ML",
+      "predicate": "dependsOn",
+      "object": "anyscale",
+      "subject_qid": null,
+      "object_qid": "Q116413452",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "claude",
+      "subject": "labmlai/annotated_deep_learning_paper_implementations",
+      "predicate": "writtenInLanguage",
+      "object": "python",
+      "subject_qid": null,
+      "object_qid": "Q28865",
+      "wd_property": "P277",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "claude",
+      "subject": "microsoft/qlib",
+      "predicate": "dependsOn",
+      "object": "pandas",
+      "subject_qid": "Q130925596",
+      "object_qid": "Q15967387",
+      "wd_property": "P1547",
+      "classification": "STATEMENT-NOVEL",
+      "statement_found": false
+    },
+    {
+      "extractor": "claude",
+      "subject": "deepfakes/faceswap",
+      "predicate": "appliesMethod",
+      "object": "deep learning",
+      "subject_qid": null,
+      "object_qid": "Q197536",
+      "wd_property": null,
+      "classification": "PROPERTY-NOVEL",
+      "statement_found": null
+    },
+    {
+      "extractor": "claude",
+      "subject": "mlabonne/llm-course",
+      "predicate": "usesLibrary",
+      "object": "axolotl",
+      "subject_qid": null,
+      "object_qid": "Q22718",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "claude",
+      "subject": "microsoft/qlib",
+      "predicate": "dependsOn",
+      "object": "filelock",
+      "subject_qid": "Q130925596",
+      "object_qid": "Q107380561",
+      "wd_property": "P1547",
+      "classification": "STATEMENT-NOVEL",
+      "statement_found": false
+    },
+    {
+      "extractor": "claude",
+      "subject": "labmlai/annotated_deep_learning_paper_implementations",
+      "predicate": "dependsOn",
+      "object": "torch",
+      "subject_qid": null,
+      "object_qid": "Q47509047",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "claude",
+      "subject": "GokuMohandas/Made-With-ML",
+      "predicate": "dependsOn",
+      "object": "pytest-cov",
+      "subject_qid": null,
+      "object_qid": "Q107381131",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "claude",
+      "subject": "pytorch/pytorch",
+      "predicate": "usesLibrary",
+      "object": "cython",
+      "subject_qid": "Q47509047",
+      "object_qid": "Q975594",
+      "wd_property": "P1547",
+      "classification": "STATEMENT-NOVEL",
+      "statement_found": false
+    },
+    {
+      "extractor": "claude",
+      "subject": "binhnguyennus/awesome-scalability",
+      "predicate": "addressesDomain",
+      "object": "distributed systems",
+      "subject_qid": null,
+      "object_qid": "Q3962217",
+      "wd_property": "P921",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "binhnguyennus/awesome-scalability",
+      "predicate": "appliesMethod",
+      "object": "design principles",
+      "subject_qid": null,
+      "object_qid": "Q105422226",
+      "wd_property": null,
+      "classification": "PROPERTY-NOVEL",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "GokuMohandas/Made-With-ML",
+      "predicate": "dependsOn",
+      "object": "typer",
+      "subject_qid": null,
+      "object_qid": "Q7860937",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "GokuMohandas/Made-With-ML",
+      "predicate": "dependsOn",
+      "object": "anyscale",
+      "subject_qid": null,
+      "object_qid": "Q116413452",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "labmlai/annotated_deep_learning_paper_implementations",
+      "predicate": "addressesDomain",
+      "object": "AI/ML development",
+      "subject_qid": null,
+      "object_qid": "Q132168422",
+      "wd_property": "P921",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "gradio-app/gradio",
+      "predicate": "writtenInLanguage",
+      "object": "python",
+      "subject_qid": null,
+      "object_qid": "Q28865",
+      "wd_property": "P277",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "Avik-Jain/100-Days-Of-ML-Code",
+      "predicate": "implementsTask",
+      "object": "data preprocessing",
+      "subject_qid": null,
+      "object_qid": "Q5227332",
+      "wd_property": null,
+      "classification": "PROPERTY-NOVEL",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "keras-team/keras",
+      "predicate": "hasIssueAbout",
+      "object": "TextVectorization support for Grain datasets",
+      "subject_qid": null,
+      "object_qid": null,
+      "wd_property": null,
+      "classification": "PROPERTY-NOVEL",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "gradio-app/gradio",
+      "predicate": "usesLibrary",
+      "object": "safehttpx",
+      "subject_qid": null,
+      "object_qid": null,
+      "wd_property": "P1547",
+      "classification": "LEXICAL-NOVEL",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "gradio-app/gradio",
+      "predicate": "usesLibrary",
+      "object": "gradio-client",
+      "subject_qid": null,
+      "object_qid": "Q120733210",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "JuliaLang/julia",
+      "predicate": "usesLibrary",
+      "object": "git",
+      "subject_qid": null,
+      "object_qid": "Q186055",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "pathwaycom/llm-app",
+      "predicate": "implementsTask",
+      "object": "RAG",
+      "subject_qid": null,
+      "object_qid": "Q2728155",
+      "wd_property": null,
+      "classification": "PROPERTY-NOVEL",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "mlabonne/llm-course",
+      "predicate": "usesLibrary",
+      "object": "neural networks",
+      "subject_qid": null,
+      "object_qid": "Q15708873",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "GokuMohandas/Made-With-ML",
+      "predicate": "dependsOn",
+      "object": "mkdocs",
+      "subject_qid": null,
+      "object_qid": "Q102565362",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "microsoft/AI-For-Beginners",
+      "predicate": "usesLibrary",
+      "object": "keras",
+      "subject_qid": null,
+      "object_qid": "Q13094290",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    },
+    {
+      "extractor": "llm",
+      "subject": "GokuMohandas/Made-With-ML",
+      "predicate": "dependsOn",
+      "object": "mkdocstrings",
+      "subject_qid": null,
+      "object_qid": "Q107385854",
+      "wd_property": "P1547",
+      "classification": "UNRESOLVED",
+      "statement_found": null
+    }
+  ],
+  "aggregate": {
+    "claude": {
+      "STATEMENT-NOVEL": 5,
+      "PROPERTY-NOVEL": 4,
+      "UNRESOLVED": 6
+    },
+    "TOTAL": {
+      "STATEMENT-NOVEL": 5,
+      "PROPERTY-NOVEL": 8,
+      "UNRESOLVED": 16,
+      "LEXICAL-NOVEL": 1
+    },
+    "llm": {
+      "PROPERTY-NOVEL": 4,
+      "UNRESOLVED": 10,
+      "LEXICAL-NOVEL": 1
+    }
+  }
+}
