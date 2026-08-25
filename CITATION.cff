@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "LLM-Assisted Knowledge Graph Enrichment from GitHub Repositories: A Preliminary Empirical Study with Cross-Vendor LLM Comparison"
+authors:
+  - family-names: "Khan"
+    given-names: "Muhammad Imran"
+    affiliation: "Nara Institute of Science and Technology (NAIST)"
+    orcid: "https://orcid.org/0009-0007-9263-093X"
+version: "1.0.0"
+date-released: "2026-08-15"
+repository-code: "https://github.com/ikhan-apu/icca-kg-enrichment"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "LLM-Assisted Knowledge Graph Enrichment from GitHub Repositories: A Preliminary Empirical Study with Cross-Vendor LLM Comparison"
+  authors:
+    - family-names: "Khan"
+      given-names: "Muhammad Imran"
+	- family-names: "Islam"
+      given-names: "A S M Nazrul"
+	- family-names: "Islam"
+      given-names: "Adnan Imranul"
+	- family-names: "Sultana"
+      given-names: "Rafia"
+	- family-names: "Alam"
+      given-names: "Md. Rajibul"
+  conference:
+    name: "International Conference on Computing Advancements (ICCA)"
+    year: 2026
+    location: "Dhaka, Bangladesh"
